@@ -7,8 +7,7 @@
 
 ## Vue
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [登录拦截](https://github.com/WangShuXian6/blog/wiki/Vue)
 
 ## Communication
 
