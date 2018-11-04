@@ -1,6 +1,6 @@
 ## 博客简介
 
-* [简介](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [简介](https://github.com/WangShuXian6/blog/wiki)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [其他](http://onevcat.github.io/Kingfisher/)
