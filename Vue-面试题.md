@@ -8,7 +8,7 @@
 
 　　->在 router 目录下的 index.js 文件中，对 path 属性加上 /:id。
 
-　　- >使用 router 对象的 params.id 获取
+　　->使用 router 对象的 params.id 获取
 
 #### 3、vue-router 有哪几种导航钩子?
 
@@ -16,11 +16,11 @@
 
 　　>(1)、全局导航钩子
 
-　　　　->router.beforeEach(to, from, next),
+　　　　>- router.beforeEach(to, from, next),
 
-　　　　->router.beforeResolve(to, from, next),
+　　　　>- router.beforeResolve(to, from, next),
 
-　　　　->router.afterEach(to, from ,next)
+　　　　>- router.afterEach(to, from ,next)
 
 　　>(2)、组件内钩子
 　　　　
