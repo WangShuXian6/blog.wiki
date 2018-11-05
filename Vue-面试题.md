@@ -1,8 +1,8 @@
 ### 基础必备
 #### 1、active-class 是哪个组件的属性？嵌套路由怎么定义
 
-　　>(1)、active-class 是 vue-router 模块的 router-link 组件的属性
-　　>(2)、使用 children 定义嵌套路由
+　　> (1)、active-class 是 vue-router 模块的 router-link 组件的属性
+　　> (2)、使用 children 定义嵌套路由
 
 #### 2、怎么定义 vue-router 的动态路由? 怎么获取传过来的值
 
