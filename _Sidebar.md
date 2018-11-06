@@ -16,7 +16,7 @@
 
 ## 小程序
 
-* [小程序]()
+* [小程序](https://github.com/WangShuXian6/blog/wiki/小程序)
 
 ## Communication
 
